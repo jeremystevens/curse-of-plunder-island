@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Curse of Plunder Island</title>
+  <meta name="description" content="A pixel-art pirate platform game in seven levels: an island, a pirate ship, a cursed shore, a storm at sea, a lost vault, a deep cave and the rival captain ship, each with a boss. Easy and hard modes. Keyboard, mouse or touch.">
+  <meta name="author" content="Jeremy Stevens">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="assets/sprites/interface/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="game" tabindex="0" aria-label="Curse of Plunder Island, a platform game starring Captain Clown Nose. Arrow keys walk, Space jumps, S or R attacks, P pauses, M turns sound off."></canvas>
+  <div id="wait">Loading</div>
+
+  <!-- The order matters: each file uses what the ones above it set up. -->
+  <script src="js/config.js"></script>
+  <script src="js/sprites.js"></script>
+  <script src="js/sounds.js"></script>
+  <script src="js/levels.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/enemies.js"></script>
+  <script src="js/bosses.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/drawing.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
