@@ -6,9 +6,11 @@
 
 **A free pirate platformer that runs in your browser. No install, no account, no ads.**
 
+<a href="https://jeremystevens.github.io/curse-of-plunder-island/"><img src="docs/images/play-now.svg" alt="Play now in your browser" width="360"></a>
+
 `FREE` &nbsp;·&nbsp; `OPEN SOURCE` &nbsp;·&nbsp; `PLAIN JAVASCRIPT` &nbsp;·&nbsp; `KEYBOARD + TOUCH` &nbsp;·&nbsp; `GPL 3.0`
 
-[**▶ Play it**](#-play-it-in-30-seconds) &nbsp;•&nbsp; [**The seven levels**](#-the-seven-levels) &nbsp;•&nbsp; [**The bosses**](#-most-wanted) &nbsp;•&nbsp; [**Mod it**](#-open-the-hood)
+[**How to play**](#-how-to-play) &nbsp;•&nbsp; [**The seven levels**](#-the-seven-levels) &nbsp;•&nbsp; [**The bosses**](#-most-wanted) &nbsp;•&nbsp; [**Mod it**](#-open-the-hood)
 
 <img src="docs/images/gameplay.gif" alt="Gameplay: smashing a totem, lightning on the deck, and fights with the Whale, the Bald Pirate, Big Guy and the Captain" width="100%">
 
@@ -24,13 +26,15 @@
 >
 > **Your orders:** run, jump, slash, and get off the island alive.
 
-## ⚡ Play it in 30 seconds
+## ⚡ How to play
+
+**[Play it online](https://jeremystevens.github.io/curse-of-plunder-island/)**, right now, in any modern browser. Turn your sound on, press Enter, and pick **Easy** or **Hard**.
+
+**Or keep a copy** and play without the internet:
 
 1. Press the green **Code** button at the top of this page, then **Download ZIP**.
 2. Unzip it.
 3. Open **`index.html`** in your browser.
-
-That's it. Turn your sound on, press Enter, and pick **Easy** or **Hard**.
 
 | Control | Key |
 | :-- | :-- |
